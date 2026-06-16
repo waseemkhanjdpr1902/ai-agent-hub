@@ -1,0 +1,6 @@
+{
+  "name": "AI Agent Hub",
+  "description": "Discover, design, and track over 500+ dynamic AI Agent projects. Built-in custom agent blueprint generator, subscription tier controls, and local implementation tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
